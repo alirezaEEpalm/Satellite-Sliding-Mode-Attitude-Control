@@ -12,22 +12,17 @@ The objective is to design a robust attitude control law that handles:
 
 ### 1. Dynamics
 The satellite rigid body dynamics are governed by:
-$$
-J * \dot{\omega} = -\omega^	\times J \omega + u + 	\tau_{dist}
-$$
+$$J * \dot{\omega} = -\omega^	\times J \omega + u + 	\tau_{dist}$$
 
 ### 2. Control Strategy
 We define the attitude error quaternion as $q_e = q_d^{-1} \otimes q$. The sliding surface is chosen as:
-$$
-s = \omega + \lambda q_{ev}
-$$
+$$s = \omega + \lambda q_{ev}$$
 where \lambda is a positive definite diagonal matrix.
 
 ### 3. Control Law
 To mitigate chattering, a saturation function (sat) is used instead of the signum function:
-$$
-u = \omega^	\times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \operatorname{sat}(s)
-$$
+$$u = \omega^	\times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \operatorname{sat}(s)$$
+
 ## Files Included
 - `mfile_smc.m`: The main MATLAB simulation script. It includes:
   - Inertia matrix definition.
