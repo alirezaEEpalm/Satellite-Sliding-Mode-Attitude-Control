@@ -25,7 +25,7 @@ where \lambda is a positive definite diagonal matrix.
 ### 3. Control Law
 To mitigate chattering, a saturation function (sat) is used instead of the signum function:
 
-$$u = \omega^T \times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \mathrm{sat}(s)$$
+$$u = \omega^\times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \mathrm{sat}(s)$$
 
 ## Files Included
 - `mfile_smc.m`: The main MATLAB simulation script. It includes:
