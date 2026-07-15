@@ -25,7 +25,7 @@ where \lambda is a positive definite diagonal matrix.
 ### 3. Control Law
 To mitigate chattering, a saturation function (sat) is used instead of the signum function:
 
-$$u = \omega^ \times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \operatorname{sat}(s)$$
+$$u = \omega^T \times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \mathrm{sat}(s)$$
 
 ## Files Included
 - `mfile_smc.m`: The main MATLAB simulation script. It includes:
@@ -34,7 +34,7 @@ $$u = \omega^ \times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \operatornam
   - Sliding Mode Control logic (with `sat` implementation).
   - Disturbance modeling.
   - Visualization of phase plots and control effort.
-- `sec1.tex`: The theoretical report (in Persian) detailing the stability analysis via Lyapunov candidate function V = 1/2 s^T J s.
+- `sec1.tex`: The theoretical report (in Persian) detailing the stability analysis via Lyapunov candidate function $V = 1/2 s^T J s$.
 
 ## Requirements
 - MATLAB (tested with standard toolboxes).
