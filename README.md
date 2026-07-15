@@ -47,16 +47,16 @@ $$u = \omega^\times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \mathrm{sat}(
 ## Simulation Results
 
 ### Phase plane with saturation
-![Phase plane with saturation](SMC_phasePlane_sat.png)
+![Phase plane with saturation](Figures/SMC_phasePlane_sat.png)
 
 ### Phase plane with sign function
-![Phase plane with sign function](SMC_phasePlane_sign.png)
+![Phase plane with sign function](Figures/SMC_phasePlane_sign.png)
 
 ### Time-response results with saturation
-![Time-response results with saturation](SMC_results_sat.png)
+![Time-response results with saturation](Figures/SMC_results_sat.png)
 
 ### Time-response results with sign function
-![Time-response results with sign function](SMC_results_sign.png)
+![Time-response results with sign function](Figures/SMC_results_sign.png)
 
 ---
 Created for Control Systems Engineering.
