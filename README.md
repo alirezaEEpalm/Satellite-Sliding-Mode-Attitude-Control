@@ -34,8 +34,7 @@ $$u = \omega^\times J \omega - J \lambda \dot{q}_{ev} - K s - \rho \mathrm{sat}(
   - Sliding Mode Control logic (with `sat` implementation).
   - Disturbance modeling.
   - Visualization of phase plots and control effort.
-- `sec1.tex`: The theoretical report (in Persian) detailing the stability analysis via Lyapunov candidate function $V = 1/2 s^T J s$.
-
+- 
 ## Requirements
 - MATLAB (tested with standard toolboxes).
 
